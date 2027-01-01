@@ -27,9 +27,9 @@ dependencies = [
 Repository = "https://github.com/vedicreader/gheasy"
 Documentation = "https://vedicreader.github.io/gheasy/"
 
-[project.entry-points.nbdev]
-gheasy = "gheasy._modidx:d"
 
+[project.entry-points.fastship]
+gheasy = "gheasy._modidx:d"
 [project.scripts]
 gheasy = "gheasy.core:main"
 
@@ -46,15 +46,22 @@ include = [
     "/pyproject.toml",
 ]
 
-[tool.nbdev]
-
+[tool.fastship]
+ship-path = "nbs"
+math = "dollars"
+title = "gheasy"
+site-url = "https://vedicreader.github.io/gheasy"
+description = "github made easy"
+open-graph = true
+twitter-card = true
+toc = true
 [dependency-groups]
 dev = [
     "cfeasy>=0.0.2",
     "dockeasy>=0.0.3",
     "fastaistyle>=0.0.15",
     "koshas>=0.0.6",
-    "nbdev>=3.0.12",
+    "fastship>=0.1.56",
     "notebook>=7.5.5",
     "pytest>=9.0.2",
     "vpseasy>=0.0.1",
